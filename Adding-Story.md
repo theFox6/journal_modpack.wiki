@@ -1,4 +1,4 @@
-[< wiki home](Home.md)
+[< wiki home](..)
 # adding story
 ## creating a new minetest mod
 To create a new mod for minetest you have to locate

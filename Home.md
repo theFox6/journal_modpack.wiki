@@ -2,20 +2,20 @@
 
 ## contents
 * home
-  * [goal](Home.md#goal)
-  * [using journal](Home.md#using-journal)
-  * [mods within the modpack](Home.md#mods-within-the-modpack)
-* [adding story](Adding-Story.md)
-  * [creating a new minetest mod](Adding-Story.md#creating-a-new-minetest-mod)
-  * [setting up the mod conf](Adding-Story.md#setting-up-the-mod-conf)
-  * [modding with journal](Adding-Story.md#modding-with-journal)
-    * [adding a dependency](Adding-Story.md#adding-a-dependency)
-    * [what are modules](Adding-Story.md#what-are-modules)
-    * [loading journal modules](Adding-Story.md#loading-journal-modules)
-  * [sections and entries](Adding-Story.md#sections-and-entries)
-    * [sections](Adding-Story.md#sections)
-  * [using triggers](Adding-Story.md#triggers)
-  * [storing playerdata](Adding-Story.md#playerdata)
+  * [goal](wiki#goal)
+  * [using journal](wiki#using-journal)
+  * [mods within the modpack](wiki#mods-within-the-modpack)
+* [adding story](wiki/Adding-Story)
+  * [creating a new minetest mod](wiki/Adding-Story#creating-a-new-minetest-mod)
+  * [setting up the mod conf](wiki/Adding-Story#setting-up-the-mod-conf)
+  * [modding with journal](wiki/Adding-Story#modding-with-journal)
+    * [adding a dependency](wiki/Adding-Story#adding-a-dependency)
+    * [what are modules](wiki/Adding-Story#what-are-modules)
+    * [loading journal modules](wiki/Adding-Story#loading-journal-modules)
+  * [sections and entries](wiki/Adding-Story#sections-and-entries)
+    * [sections](wiki/Adding-Story#sections)
+  * [using triggers](wiki/Adding-Story#triggers)
+  * [storing playerdata](wiki/Adding-Story#playerdata)
 * expanding journal
   * adding support for journal
   * adding triggers
@@ -38,7 +38,7 @@ When a mod adds a journal entry and a storyline makes progress a banner is shown
 It tells the player to open his journal to see the new entry.  
 The section that contains new notes will be highlited in the section list.
 Sections with new entries are colored yellow.  
-To learn how to create story using the journal mod see [adding story](Adding-Story.md)
+To learn how to create story using the journal mod see [adding story](wiki/Adding-Story)
 
 ## mods within the modpack
 ### journal
