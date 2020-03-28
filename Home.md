@@ -2,9 +2,9 @@
 
 ## contents
 * home
-  * [goal](wiki#goal)
-  * [using journal](wiki#using-journal)
-  * [mods within the modpack](wiki#mods-within-the-modpack)
+  * [goal](#goal)
+  * [using journal](#using-journal)
+  * [mods within the modpack](#mods-within-the-modpack)
 * [adding story](wiki/Adding-Story)
   * [creating a new minetest mod](wiki/Adding-Story#creating-a-new-minetest-mod)
   * [setting up the mod conf](wiki/Adding-Story#setting-up-the-mod-conf)
