@@ -15,10 +15,12 @@
   * [sections and entries](wiki/Adding-Story#sections-and-entries)
     * [sections](wiki/Adding-Story#sections)
   * [using triggers](wiki/Adding-Story#triggers)
+  * [counters](wiki/Adding-Story#counters)
   * [storing playerdata](wiki/Adding-Story#playerdata)
-* expanding journal
-  * adding support for journal
-  * adding triggers
+* [expanding journal](wiki/expanding)
+  * [adding support for journal](wiki/expanding#adding-journal-support)
+  * [adding triggers](wiki/expanding#adding-triggers)
+* [known journal using mods](#known-story-mods)
 
 ## goal
 The goal of this mod/modpack is to add some immersion to the singleplayer mode of minetest.
@@ -47,3 +49,6 @@ The very mod that adds the journal.
 ### extra_triggers
 A mod that adds triggers which have no proper callbacks in minetest.  
 They are hacky and might cause trouble.
+
+## known story mods
+The [pirate story](https://content.minetest.net/packages/theFox/pirate_story/).
