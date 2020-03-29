@@ -181,7 +181,7 @@ triggers["register_on_"..name]({...})
 -- which is used in the description to generalize
 ```
 
-Usage of triggers["register_on_"..name](def):  
+Usage of `triggers["register_on_"..name](def)`:  
 Meaning the usage of all register_on_ functions.
 like: triggers.register_on_craft, triggers.register_on_join, etc.  
 `def` should be a table containing the trigger definition.
